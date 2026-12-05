@@ -14,7 +14,7 @@ WSL 실습 화면을 처음부터 끝까지 **파노라마 PNG 한 장과 PDF**�
 | **Version** | v1.4.1 (PATCH) |
 | **Versioning** | MAJOR.MINOR.PATCH |
 | **Platform** | Windows, Windows Terminal, WSL Bash |
-| **Runtime** | Python 3.14.2 검증 |
+| **Runtime** | Python 3.14.10 |
 | **Output** | 파노라마 PNG 한 장과 PDF |
 | **Permission** | 관리자 권한 불필요 |
 
@@ -50,7 +50,7 @@ linux-terminal-recorder/
 ## 🚀 Quick Start
 
 필요 환경: Windows Python, Windows Terminal, WSL의 Bash.
-실제 검증 환경은 Python 3.14.2 / Ubuntu-26.04다. 관리자 권한은 필요하지 않다.
+현재 Windows 개발 환경은 Python 3.14.10이다. Linux 기록 기능은 Ubuntu-26.04에서 검증했다. 관리자 권한은 필요하지 않다.
 
 **시작·종료 명령은 WSL 내부가 아닌 Windows PowerShell에서 실행한다.**
 
