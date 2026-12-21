@@ -233,7 +233,7 @@ GUI 테스트는 600줄 출력·한글·색상·긴 줄·화면 지우기 방지
 - `.gitattributes`는 WSL에서 읽는 Bash 설정을 포함한 소스 파일을 LF 줄바꿈으로 유지한다.
 - `.gitignore`는 이미 추적한 파일이나 웹 페이지에서 직접 선택해 업로드하는 파일을 숨기지 않는다.
   업로드 전 `git status --short`와 `git diff --cached`로 실제 포함 파일을 확인한다.
-- 라이선스는 MIT이며 `LICENSE` 파일을 따른다.
+- 라이선스는 MIT + NO CLAUDE License (MITNC-1.0)이며 `LICENSE` 파일을 따른다.
 
 ## 🧰 Tech Stack
 
