@@ -86,3 +86,18 @@ is furnished to do so, subject to the following conditions:
    CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
    TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE WORK
    OR THE USE OR OTHER DEALINGS IN THE WORK.
+
+4. PROJECT-SPECIFIC NOTICES.
+   These notices do not limit the permissions granted above.
+
+   (a) Captured content. The Work captures what is visible in the
+       terminal, which may include passwords, tokens, file paths, and
+       personal information. Users must review every output before
+       sharing or submitting it. Outputs belong to their users, and the
+       Work claims no rights in them.
+   (b) Third-party components. Windows Terminal, WSL, Python, and the
+       libraries listed in requirements.txt remain under their own
+       licenses.
+   (c) Course and exam rules. Users are responsible for complying with
+       the rules of any course or exam for which they produce or submit
+       recordings.
